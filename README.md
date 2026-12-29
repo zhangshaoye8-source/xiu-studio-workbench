@@ -23,7 +23,8 @@ GPT、反重力五个工具各就其位，中央地球缓缓自转，
   没有进度就写「进度未报」，绝不编造指标。
 
 最新实拍截图（2026-12-29，主权者 wolfzhang，在线 7/11；只保留桌面和
-手机两张，JPG 原图为 docs/desktop-latest.jpg 与 docs/mobile-latest.jpg）：
+手机两张。GitHub 上以同图 SVG 显示，JPG 原图在本地 docs/desktop-latest.jpg
+与 docs/mobile-latest.jpg，二进制文件无法经当前通道上传到 GitHub）：
 
 
 ![桌面端指挥屏最新版](docs/desktop.svg)
@@ -63,8 +64,8 @@ docs/auto-dispatch.md     # 自动执行机制：巡检/接单锁/成果挂载
 docs/help.md              # 图文操作教程
 docs/desktop.svg          # 桌面端最新截图（GitHub 显示版）
 docs/mobile.svg           # 手机端最新截图（GitHub 显示版）
-docs/desktop-latest.jpg   # 桌面端最新截图 JPG 原图
-docs/mobile-latest.jpg    # 手机端最新截图 JPG 原图
+docs/desktop-latest.jpg   # 桌面端最新截图 JPG 原图（本地文件）
+docs/mobile-latest.jpg    # 手机端最新截图 JPG 原图（本地文件）
 LICENSE                   # MIT
 ```
 
