@@ -21,9 +21,9 @@
 
 设计预览（图中数字为设计占位，实际建成后全部换成你的真实任务数据）：
 
-![桌面端指挥屏](https://raw.githubusercontent.com/momoday/xiu-studio-workbench/main/docs/screenshots/desktop.jpg)
+> 桌面端指挥屏最新截图（2026-12-29，zhang主权者+Q版形象+GPT/反重力工具层）：见工作台内「帮助」按钮，旧参考图已移除。
 
-![手机端四层布局](https://raw.githubusercontent.com/momoday/xiu-studio-workbench/main/docs/screenshots/mobile.jpg)
+> 手机端四层布局最新截图：同上，见工作台内「帮助」按钮。
 
 ## 安装使用
 
