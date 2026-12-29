@@ -61,3 +61,7 @@ LICENSE                   # MIT
 ## 许可证
 
 MIT © Xiu / momoday。随便用、随便改，保留署名即可。
+
+## 帮助
+
+[📖 图文操作教程（桌面/手机/派任务/拍板）](docs/help.md)
