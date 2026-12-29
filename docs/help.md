@@ -1,5 +1,7 @@
 # AI团队工作台操作说明
 
+> 更新：2026-12-29，主权者形象已换为本人照片生成的Q版卡通形象，所有页面统一使用。
+
 ![桌面端指挥屏](https://raw.githubusercontent.com/momoday/xiu-studio-workbench/main/docs/screenshots/desktop.jpg)
 
 ![手机端四层布局](https://raw.githubusercontent.com/momoday/xiu-studio-workbench/main/docs/screenshots/mobile.jpg)
